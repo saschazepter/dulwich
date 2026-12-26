@@ -42,6 +42,10 @@
    2 GiB and 4 GiB through a ``multi-pack-index`` that has no large
    offset chunk. (Jelmer Vernooĳ, #2642)
 
+ * Support bundles for SHA-256 repositories. The ``object-format``
+   capability was ignored when reading or fetching from a bundle and not
+   written when creating one. (Jelmer Vernooĳ, #2640)
+
 1.2.22	2026-11-24
 
  * Fix ``UnicodeDecodeError`` in diffs for paths that aren't valid UTF-8.
